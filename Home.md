@@ -1,7 +1,7 @@
 # About
 SuperMod is a model-driven revision and variation control system that supports collaborative model-driven and/or software product line engineering based on the Eclipse Modeling Framework (EMF).
 
-The tool was originally developed by Felix Schwägerl in the context of his Ph.D. thesis (Version Control and Product Lines in Model-Driven Software Engineering, University of Bayreuth, 2018) and then released under the EPL.
+The tool was originally developed by Felix Schwägerl in the context of his Ph.D. thesis (Version Control and Product Lines in Model-Driven Software Engineering, University of Bayreuth, 2018) and then released publicly under the EPL.
 
 Always keep in mind that SuperMod is an academic prototype. Some important VCS features such as user authentication, revision browsing, cherry-picking etc. are missing.
 
